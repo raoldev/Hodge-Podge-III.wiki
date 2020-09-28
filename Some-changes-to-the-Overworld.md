@@ -22,4 +22,4 @@ Not related to the Overworld but to the Nether, Wither Skeletons now drop **With
 Finally, there are many new structures, like the **Mystical Fountain** (where there is a statue that can heal you) and the Snow Temple (found in snowy biomes), but the most important one is the Golden Temple.
 
 
-The **Golden Temple** is important because you can find the item needed to get to the first dimension, the **Scepter of the DarkWorld**.
+The **Golden Temple** is important because there it hosts the item needed to get to the first dimension, the **Scepter of the DarkWorld**.
