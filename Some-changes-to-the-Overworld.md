@@ -12,7 +12,7 @@ Silver can also be used to craft the **Silver Apple**, a powerful food that rese
 
 ***
 
-There also is a new mob drop: **Tallow **. You can get it by hunting Pigs or smelting their already cooked meat. Tallow can be used for crafting some decorative blocks, like Candles. 
+There also is a new mob drop: **Tallow**. You can get it by hunting Pigs or smelting their already cooked meat. Tallow can be used for crafting some decorative blocks, like Candles. 
 
 
 Not related to the Overworld but to the Nether, Wither Skeletons now drop **Wither Bones**. You can use them to create a bone meal that rather than fertilising the soil kills nearby plants (I don't know how could it be useful anyway). They also have many uses you'll discover later.
